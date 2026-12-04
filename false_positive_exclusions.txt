@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -10,7 +11,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
 Hubski
 Instapaper
@@ -19,6 +19,7 @@ LushStories
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -37,10 +38,10 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
